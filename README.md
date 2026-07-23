@@ -7,6 +7,6 @@
 # Usage
 ```bash
 cd path/to/extract-rbx
-lune run main path/to/place-file.rbxlx
+lune run main <path/to/place-file.rbxlx> (model-format: rbxm/rbxmx)
 ```
-- Will dump the entirety of `ReplicatedStorage` into `extract-rbx/place-file/`
+- Will dump the entirety of the into `extract-rbx/place-file/`
